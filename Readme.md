@@ -112,7 +112,6 @@ wget https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2F
 tar zxf kustomize_v3.8.5_linux_amd64.tar.gz 
 sudo mv  kustomize /usr/local/bin
 which kustomize
-kustomize version
 ```
 ### Kubernetes Installation
 This section is needed for Kubernetes cluster setup.

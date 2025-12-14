@@ -29,9 +29,6 @@ The Kubeflow project is dedicated to making deployments of machine learning (ML)
 For this project environment we used:
 - 3 Ubuntu 22.04 Servers. 
 - 3 VMs with Intel(R) Core (TM) i7-4790 CPU @ 3.60GHz and 16GB RAM DDR3.
-- `Master node IP:` 192.168.0.111
-- `Worker1 node IP:` 192.168.0.169
-- `Worker2 node IP:` 192.168.1.35
 
 ## Kubeflow components
 This section introduce every Kubeflow componenets and their utilities.
